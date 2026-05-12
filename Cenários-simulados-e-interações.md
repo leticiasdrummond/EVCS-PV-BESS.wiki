@@ -1,5 +1,7 @@
 Welcome to the EVCS-PV-BESS wiki!
-User: Quais são os possíveis cenários simulados? Especificar cada alteração especifica e como elas funcionam em conjunto entre si
+
+**Questões sobre o código e projeto respondidas**
+> Quais são os possíveis cenários simulados? Especificar cada alteração especifica e como elas funcionam em conjunto entre si
 
 GitHub Copilot: Read [](file:///c%3A/Users/letic/OneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Guilherme/EVSC%20git%20hub)
 
@@ -7,7 +9,7 @@ Read [](file:///c%3A/Users/letic/OneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Gu
 
 Read [](file:///c%3A/Users/letic/OneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Guilherme/EVSC%20git%20hub/main.py#200-200), lines 200 to 632
 
-Read [](file:///c%3A/Users/letic/OneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Guilherme/EVSC%20git%20hub/dados_exemplo.dat)
+Read []([dados_exemplo.dat](https://github.com/leticiasdrummond/EVCS-PV-BESS/blob/0a365b167aa8b9593a95365ca2c3f99388756054/main.py))
 
 Hoje o script simula **um unico cenario por execucao**, definido pelos parametros do arquivo dados_exemplo.dat. Nao existe um loop de cenarios; voce cria novos cenarios alterando esses parametros (o modelo e as regras estao em main.py).
 
