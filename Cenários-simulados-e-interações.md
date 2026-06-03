@@ -1,9 +1,9 @@
-Welcome to the EVCS-PV-BESS wiki!
+Bem vind@ ao EVCS-PV-BESS - registre o que quiser compartilhar! 🖥️📹📚📪✏️📝📎🗃️!
 
 **Questões sobre o código e projeto respondidas**
 > Quais são os possíveis cenários simulados? Especificar cada alteração especifica e como elas funcionam em conjunto entre si
 
-GitHub Copilot: Read [](file:///c%3A/Users/letic/OneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Guilherme/EVSC%20git%20hub)
+GitHub Copilot: Read [](fOneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Guilherme/EVSC%20git%20hub)
 
 Read [](file:///c%3A/Users/letic/OneDrive/FAPESP%20PROJETO/4-%20Vers%C3%A3o%20Guilherme/EVSC%20git%20hub/main.py#1-1), lines 1 to 200
 
@@ -34,6 +34,6 @@ Hoje o script simula **um unico cenario por execucao**, definido pelos parametro
   - Mudam o **espaco viavel** e o custo de investir, afetando o tamanho otimo de PV/BESS/trafo e o despacho.  
   - Interacao: perfis de demanda e irradiancia + limites tecnicos determinam a necessidade de importacao e a atratividade do armazenamento.
 
-Se quiser, posso:
+As altertativas de execução tambem permitem:
 1) montar uma tabela com os 4 cenarios “principais” combinando `allow_grid_export` (0/1) e `use_article_like_objective` (0/1);  
 2) sugerir conjuntos de parametros para cenarios “otimista”, “base” e “conservador”.
