@@ -1,4 +1,4 @@
-REferencia de análise super aplicada ao projeto: https://iea-pvps.org/wp-content/uploads/2026/01/IEA-PVPS-T17-8-2026-REPORT-PV-Charging-Stations.pdf
+Referência de análise super aplicada ao projeto: https://iea-pvps.org/wp-content/uploads/2026/01/IEA-PVPS-T17-8-2026-REPORT-PV-Charging-Stations.pdf
 ***
 ### Comparativo das Dimensões dos Estudos
 
